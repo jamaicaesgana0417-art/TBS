@@ -1,7 +1,3 @@
-/**
- * Abstract parent class for airplane seats.
- * Encapsulation: fields are private; status changes through book/cancel methods.
- */
 public abstract class Seat implements Bookable {
     private final String seatNumber;
     private final String seatType;
@@ -16,7 +12,7 @@ public abstract class Seat implements Bookable {
     }
 
     public String getSeatNumber() {
-        return seatNumber;
+        return seatNumber;  
     }
 
     public String getSeatType() {

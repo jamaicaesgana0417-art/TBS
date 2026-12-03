@@ -2,10 +2,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Main class for the Airline Ticket Booking System.
- * Sample seat records are loaded into an array when the program starts.
- */
 public class BookingApp {
     private static final String AIRLINE = "SkyWays Air";
     private static final String FLIGHT_NO = "SW 204";
@@ -13,7 +9,6 @@ public class BookingApp {
     private static final String FLIGHT_DATE = "December 18, 2026";
     private static final String DEPARTURE = "9:30 AM";
 
-    // Parent-type array enables polymorphism.
     private static final Seat[] seats = {
         new RegularSeat("A1", true),
         new RegularSeat("A2", false),
@@ -75,7 +70,7 @@ public class BookingApp {
         System.out.println("\nSEAT LIST");
         System.out.printf("%-5s %-9s %-9s %s%n", "Seat", "Type", "Status", "Fare");
         for (Seat seat : seats) {
-            seat.displayInfo(); // polymorphic call
+            seat.displayInfo(); 
         }
     }
 
@@ -110,7 +105,6 @@ public class BookingApp {
             return;
         }
 
-        // Commit the selected seats only after the user finishes selecting.
         double total = 0.0;
         System.out.println("\n============== BOOKING SUMMARY ==============");
         System.out.println("Passenger: Group / Walk-in Passenger");
